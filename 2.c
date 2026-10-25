@@ -8,7 +8,7 @@ int main()
     for (i = 0; i < 5; i++)
     {
 
-        printf("enter the marks %d\n", i + 1);
+        printf("enter the marks (0 to 100)", i + 1);
         scanf("%d", &marks[i]);
 
         total += marks[i];
